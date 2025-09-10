@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>刘智谦 - 专业简历</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-color: #2563eb;
+            --text-color: #2d3748;
+            --light-text: #718096;
+            --card-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            line-height: 1.6;
+            color: var(--text-color);
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            min-height: 100vh;
+            padding: 40px 20px;
+        }
+        
+        .resume-container {
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        
+        header h1 {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: var(--primary-color);
+            margin-bottom: 10px;
+        }
+        
+        header p {
+            font-size: 1.2rem;
+            color: var(--light-text);
+        }
+        
+        .card-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        
+        .card {
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            box-shadow: var(--card-shadow);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+        }
+        
+        .card h2 {
+            font-size: 1.5rem;
+            font-weight: 600;
+            color: var(--primary-color);
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .card ul {
+            list-style: none;
+        }
+        
+        .card ul li {
+            margin-bottom: 15px;
+            position: relative;
+            padding-left: 25px;
+        }
+        
+        .card ul li:before {
+            content: "•";
+            color: var(--primary-color);
+            font-weight: bold;
+            position: absolute;
+            left: 0;
+        }
+        
+        .card strong {
+            color: var(--primary-color);
+        }
+    </style>
+</head>
+<body>
+    <div class="resume-container">
+        <header>
+            <h1>刘智谦</h1>
+            <p>人工智能与大数据模型探索者 | 广东科学技术职业学院</p>
+        </header>
+        
+        <div class="card-container">
+            <div class="card">
+                <h2><i class="fas fa-user"></i> 基本信息</h2>
+                <ul>
+                    <li><strong>性别：</strong>男</li>
+                    <li><strong>年龄：</strong>19岁</li>
+                    <li><strong>家乡：</strong>广东惠州</li>
+                    <li><strong>在读学校：</strong>广东科学技术职业学院</li>
+                    <li><strong>专业：</strong>计算机人工智能大模型</li>
+                </ul>
+            </div>
+            
+            <div class="card">
+                <h2><i class="fas fa-code"></i> 技术能力</h2>
+                <ul>
+                    <li>熟练掌握 <strong>Python</strong> 编程，致力于数据分析和自动化工具开发。</li>
+                    <li>具备扎实的<strong>前端开发</strong>基础，熟练运用 HTML5、CSS3 和 JavaScript 构建用户友好的界面。</li>
+                </ul>
+            </div>
+            
+            <div class="card">
+                <h2><i class="fas fa-heart"></i> 兴趣爱好</h2>
+                <ul>
+                    <li><strong>羽毛球：</strong>在团队协作中锻炼沟通与策略执行能力。</li>
+                    <li><strong>音乐：</strong>保持创造性与情感感知。</li>
+                    <li><strong>策略游戏：</strong>持续培养系统性思维与复杂问题解决能力。</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
